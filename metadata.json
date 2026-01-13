@@ -1,0 +1,8 @@
+
+{
+  "name": "ap)hub",
+  "description": "The ultimate edge in academic preparation. Transform study materials into mock exams that feel like the real deal. Your secret source for exam mastery.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
